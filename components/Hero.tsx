@@ -6,7 +6,7 @@ export default function Hero() {
     <section className="hero section-wrap" id="home">
       <div className="hero-copy">
         <div className="availability"><span className="status-dot" /> OPEN TO PAID INTERNSHIP OPPORTUNITIES</div>
-        <p className="hero-kicker">HELLO, I'M</p>
+        <p className="hero-kicker">HELLO, I&apos;M</p>
         <h1>Selva <span>Rejo.</span></h1>
         <h2>{portfolio.role}<br /><span>{portfolio.headline}</span></h2>
         <p className="hero-intro">{portfolio.introduction}</p>

@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
-import { portfolio } from "@/data/portfolio";
+
 
 export const metadata: Metadata = {
   title: "Selva Rejo | Data Science & Python Portfolio",
